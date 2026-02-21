@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="128" fill="#0f172a" />
+  
+  <defs>
+    <linearGradient id="gradMT" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" /> <stop offset="100%" stop-color="#8b5cf6" /> </linearGradient>
+  </defs>
+
+  <text 
+    x="50%" 
+    y="50%" 
+    font-family="system-ui, -apple-system, sans-serif" 
+    font-size="250" 
+    font-weight="900" 
+    fill="url(#gradMT)" 
+    dominant-baseline="central" 
+    text-anchor="middle"
+    letter-spacing="-10">MT</text>
+</svg>
